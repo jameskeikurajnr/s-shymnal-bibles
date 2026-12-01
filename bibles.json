@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "bibles": [
+  {
+   "code": "ES",
+   "id": "SpaRV",
+   "language": "es",
+   "native": "Español",
+   "name": "Reina-Valera (1909)",
+   "file": "es-SpaRV.csv",
+   "bytes": 4418807,
+   "verses": 31084,
+   "license": "Public domain."
+  },
+  {
+   "code": "PT",
+   "id": "PorBLivre",
+   "language": "pt",
+   "native": "Português",
+   "name": "Bíblia Livre",
+   "file": "pt-PorBLivre.csv",
+   "bytes": 4360755,
+   "verses": 31102,
+   "license": "Creative Commons Attribution (Bíblia Livre). Credit shown in the app. Licence to be re-checked before release."
+  },
+  {
+   "code": "FR",
+   "id": "FreBDM1744",
+   "language": "fr",
+   "native": "Français",
+   "name": "Martin (1744)",
+   "file": "fr-FreBDM1744.csv",
+   "bytes": 5078213,
+   "verses": 31166,
+   "license": "Public domain."
+  },
+  {
+   "code": "DE",
+   "id": "GerBoLut",
+   "language": "de",
+   "native": "Deutsch",
+   "name": "Luther",
+   "file": "de-GerBoLut.csv",
+   "bytes": 4533245,
+   "verses": 31164,
+   "license": "Public domain."
+  },
+  {
+   "code": "ZH",
+   "id": "ChiUn",
+   "language": "zh",
+   "native": "中文",
+   "name": "Chinese Union Version (1919)",
+   "file": "zh-ChiUn.csv",
+   "bytes": 3922061,
+   "verses": 31103,
+   "license": "Public domain."
+  },
+  {
+   "code": "RU",
+   "id": "RusSynodal",
+   "language": "ru",
+   "native": "Русский",
+   "name": "Synodal (1876)",
+   "file": "ru-RusSynodal.csv",
+   "bytes": 6629832,
+   "verses": 31349,
+   "license": "Public domain."
+  },
+  {
+   "code": "TL",
+   "id": "TagAngBiblia",
+   "language": "tl",
+   "native": "Tagalog",
+   "name": "Ang Biblia (1905)",
+   "file": "tl-TagAngBiblia.csv",
+   "bytes": 5341460,
+   "verses": 31102,
+   "license": "Public domain."
+  }
+ ]
+}
