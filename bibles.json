@@ -112,17 +112,6 @@
    "license": "Public domain."
   },
   {
-   "code": "RO",
-   "id": "RonRCCV",
-   "language": "ro",
-   "native": "Română",
-   "name": "Cornilescu corectată (RCCV)",
-   "file": "ro-RonRCCV.csv",
-   "bytes": 4739723,
-   "verses": 31036,
-   "license": "Public domain (as listed by open-bibles). Licence to be re-checked before release."
-  },
-  {
    "code": "HU",
    "id": "HunKaroli",
    "language": "hu",
@@ -143,17 +132,6 @@
    "bytes": 5617437,
    "verses": 31102,
    "license": "Public domain."
-  },
-  {
-   "code": "JA",
-   "id": "JapBungo",
-   "language": "ja",
-   "native": "日本語",
-   "name": "Bungo (Classical) Bible",
-   "file": "ja-JapBungo.csv",
-   "bytes": 4733598,
-   "verses": 31102,
-   "license": "Public domain (as listed by open-bibles). Licence to be re-checked before release."
   },
   {
    "code": "EL",
